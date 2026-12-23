@@ -1,0 +1,15 @@
+.env
+.env.local
+.env.*
+.DS_Store
+*.log
+tmp/
+.venv/
+
+# Local session notes
+/context_anchor.md
+
+# The public listening test uses the short WAV cues.
+/SongBench/index.html
+/SongBench/media/*.m4a
+/SongBench/media/*.mp3

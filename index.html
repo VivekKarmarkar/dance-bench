@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0d13">
+  <title>SongBench</title>
+  <meta name="description" content="Eleven songs identified from less than four seconds of audio on the first try. Hear the opening that prompted each answer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131a2c'/%3E%3Cpath stroke='%2361efcf' stroke-linecap='round' stroke-width='3' d='M5 13v6m6-11v16m6-20v24m6-18v12m5-9v6'/%3E%3C/svg%3E">
+  <!-- Tailwind's CDN build is bundled locally for offline playback. -->
+  <style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.absolute{position:absolute}.relative{position:relative}.mx-auto{margin-left:auto;margin-right:auto}.mt-0\.5{margin-top:0.125rem}.mt-3{margin-top:0.75rem}.flex{display:flex}.grid{display:grid}.h-0{height:0px}.w-0{width:0px}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-\[900px\]{max-width:900px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.grow{flex-grow:1}.place-items-center{place-items:center}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-3{gap:0.75rem}.whitespace-nowrap{white-space:nowrap}.rounded-full{border-radius:9999px}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.pb-3{padding-bottom:0.75rem}.pb-8{padding-bottom:2rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-bold{font-weight:700}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:mt-4{margin-top:1rem}.sm\:gap-4{gap:1rem}.sm\:px-7{padding-left:1.75rem;padding-right:1.75rem}.sm\:pb-4{padding-bottom:1rem}.sm\:pt-8{padding-top:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-\[15px\]{font-size:15px}.sm\:text-\[28px\]{font-size:28px}}@media (min-width: 768px){.md\:px-10{padding-left:2.5rem;padding-right:2.5rem}}
+/* SongBench. All controls share the same dark palette, including native inputs. */
+:root {
+  color-scheme: dark;
+  --page:#0a0d13; --text:#f2f5fb; --sub:#a3b0c4; --border:#222934;
+  --native:#62f1cc; --mint-ink:#062821;
+  --mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+}
+html,body { background:var(--page); color:var(--text); }
+body { font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Lato,sans-serif; }
+button,input { touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+button { transition:background-color .15s,color .15s,transform .15s; }
+button:focus-visible { outline:2px solid var(--native); outline-offset:3px; }
+header { justify-content:flex-start; }
+header h1 { letter-spacing:-.045em!important; font-weight:800!important; }
+header h1 span,.logo { color:var(--native); }
+.summary { display:flex; align-items:center; margin-left:auto; color:#acb8ca; font-size:14px; font-weight:600; gap:10px; }
+.summary i { width:3px; height:3px; border-radius:100%; background:#6b788e; }
+.deck {
+  --cap:39px; --scale:24px; position:relative; z-index:3; isolation:isolate;
+  padding:24px 28px 14px; border:1px solid #2a3446; border-radius:22px;
+  background:radial-gradient(100% 130% at 0% 0%,#1a293980,transparent 75%),
+             linear-gradient(120deg,#161f2e,#131a28 58%,#141b29);
+  box-shadow:0 12px 36px -18px #000b,inset 0 1px #ffffff04;
+}
+.deck :focus-visible { outline-color:white; }
+#play { width:52px; height:52px; background:var(--native); color:var(--mint-ink); }
+#play:hover { transform:scale(1.04); background:#98ffe6; }
+#play:active { transform:scale(.97); }
+#restart { width:40px; height:40px; color:#bfccde; }
+#restart:hover { color:white; background:#ffffff12; }
+#artist { color:#b0bdd0; line-height:1.28; }
+#title { text-wrap:balance; }
+/* The intro and its scale use the same four-second interval on every song. */
+.detail { height:206px; margin:16px 0 6px; }
+.plot { position:absolute; inset:var(--cap) 0 calc(var(--scale) + 9px); }
+canvas,#grid { display:block; position:absolute; inset:0; width:100%; height:100%; }
+#grid { pointer-events:none; background:repeating-linear-gradient(90deg, #cfdcee13 0 1px,transparent 1px 12.5%); border-right:1px solid #cfdcee13; }
+.plot::after { content:""; position:absolute; inset:0 0 0 var(--cut,100%); background:#1017237a; pointer-events:none; }
+.stem {
+  position:absolute; pointer-events:none; background:var(--native); top:-6px; bottom:0; width:2px;
+  box-shadow:0 0 0 1px #0b121ac0; z-index:1; transform:translateX(-50%); color:var(--native);
+}
+.stem::before { content:""; position:absolute; bottom:-3px; left:50%; transform:translateX(-50%);
+  width:7px; height:7px; background:currentColor; border-radius:50%; }
+.flag {
+  position:absolute; top:2px; height:31px; display:flex; align-items:center; gap:5px;
+  border-radius:7px; padding:0 9px; line-height:1; font-size:13px; font-weight:700; white-space:nowrap;
+  color:var(--native); background:#193c3b; box-shadow:inset 0 0 0 1px #60f9d348;
+}
+.flag b { font:600 12.5px var(--mono); }
+.flag::before { content:''; position:absolute; inset:-5px 0; }
+.flag:hover { background:#20504c; }
+.flag.lit { color:var(--mint-ink); background:var(--native); box-shadow:0 2px 18px #62f1cc16; }
+.scale { position:absolute; bottom:0; width:100%; font:12px/16px var(--mono); color:#a9b6cc; pointer-events:none; }
+.scale span { position:relative; width:max-content; white-space:nowrap; }
+.scale span:nth-child(2),.scale span:nth-child(3),.scale span:nth-child(4) { position:absolute; transform:translateX(-50%); }
+.scale span:nth-child(2) { left:25%; }
+.scale span:nth-child(3) { left:50%; }
+.scale span:nth-child(4) { left:75%; }
+.transport { min-height:48px; padding-top:8px; border-top:1px solid #ffffff14; font:13px var(--mono); color:#bcc9dc; }
+#passed { color:white; min-width:8ch; }
+#status { color:var(--native); font:600 13px/1.2 Inter,Lato,system-ui,sans-serif; text-align:center; }
+#status:not([hidden]) { display:block; flex:1; }
+#error { color:#ffcab2; font-size:14px; }
+/* The list keeps the controls visible while scrolling on short displays. */
+.playlist { margin-top:15px; }
+table { border-collapse:separate; border-spacing:0; }
+th { background:var(--page); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:#93a2b8; font-weight:700; padding:9px 16px; }
+th:first-child { padding-left:51px; }
+th:last-child { width:9em; }
+td { padding:0; border-bottom:1px solid var(--border); font-size:15px; }
+td:first-child { border-radius:10px 0 0 10px; }
+td:last-child { border-radius:0 10px 10px 0; font:14px var(--mono); text-align:right; padding-right:16px; white-space:nowrap; color:#c6d1e2; }
+tbody tr { cursor:pointer; }
+tbody tr:last-child td { border-bottom-color:transparent; }
+tbody tr:hover td { background:#161d29; border-color:transparent; }
+tbody tr.active td { color:var(--native); background:#112d2d; border-color:transparent; }
+td button { display:flex; align-items:center; width:100%; min-height:46px; text-align:left; padding:7px 16px; gap:17px; }
+td button:focus-visible { outline-offset:-3px; border-radius:8px; }
+td button svg { width:18px; height:18px; flex:none; color:#8998ae; }
+.active svg { color:var(--native); }
+td strong { font-weight:700; }
+td small { font-size:14px; color:var(--sub); margin-left:12px; }
+.active small { color:#a0d5cc; }
+.active td:last-child { font-weight:700; }
+@media(min-height:640px) {
+  main { display:flex; flex-direction:column; max-height:100dvh; padding-bottom:12px!important; }
+  header,.deck { flex:none; }
+  .playlist { overflow-y:auto; min-height:0; scrollbar-width:thin; scrollbar-color:#384454 transparent; }
+  .playlist th { position:sticky; top:0; z-index:2; }
+  .playlist tr,.playlist button { scroll-margin-block-start:34px; }
+}
+@media(min-height:640px) and (max-height:970px) and (min-width:681px) {
+  header { padding-top:16px!important; padding-bottom:13px!important; }
+  .deck { padding-block:19px 9px; }
+  .detail { height:clamp(155px,22vh,188px); margin:11px 0 6px; }
+
+  .playlist { margin-top:10px; }
+  .playlist td button { min-height:42px; }
+}
+@media(max-width:680px) {
+  header { gap:9px!important; }
+  .logo { width:26px; }
+  .summary { font-size:12px; gap:7px; }
+  .deck { --cap:37px; --scale:22px; padding:17px 16px 10px; border-radius:17px; }
+  #play { width:43px; height:43px; }
+  #play svg { width:23px; height:23px; }
+  #restart { width:34px; height:38px; margin-right:-5px; }
+  #title { line-height:1.16; font-size:17px; }
+  #artist { font-size:13px; }
+
+  .detail { height:158px; margin:12px 0 8px; }
+  .flag { font-size:12px; padding:0 7px; gap:4px; }
+  .flag b { font-size:12px; }
+  .scale { font-size:11px; }
+  .transport { min-height:42px; font-size:12px; gap:7px; padding-top:5px; }
+  #status { font-size:12px; }
+  .playlist { margin-top:8px; }
+  th { padding:7px 9px; font-size:10px; }
+  th:first-child { padding-left:37px; }
+  td { font-size:14px; }
+  td button { padding:7px 8px; min-height:48px; gap:11px; line-height:1.28; }
+  td small { display:block; margin:2px 0 0; font-size:12px; }
+  td:last-child { padding-right:9px; font-size:12px; }
+}
+
+@media(max-width:359px) {
+  .deck { padding-inline:12px; }
+  #title { font-size:16px; }
+  #status { font-size:11px; }
+  header h1 { font-size:20px!important; }
+  .summary { font-size:11px; gap:5px; }
+
+  .transport { gap:3px; font-size:11px; }
+}
+@media(prefers-reduced-motion:reduce) { button { transition:none; } }
+</style>
+</head>
+<body>
+  <svg class="absolute h-0 w-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="start" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4.8c0-1.36 1.37-2.05 2.51-1.37l12.02 7.22a1.57 1.57 0 0 1 0 2.7L8.91 20.57c-1.14.68-2.51 0-2.51-1.37Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><rect fill="currentColor" x="5" y="4" width="5" height="16" rx="1.3"/><rect fill="currentColor" x="14" y="4" width="5" height="16" rx="1.3"/></symbol>
+    <symbol id="return" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.2 6.8M4 4v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <main class="mx-auto max-w-[900px] px-3 sm:px-7 md:px-10 pb-8">
+    <header class="flex items-center gap-3 px-1 pt-5 sm:pt-8 pb-3 sm:pb-4">
+      <svg class="logo" width="30" height="30" aria-hidden="true" viewBox="0 0 30 30">
+        <path stroke="currentColor" fill="none" stroke-width="3.2" stroke-linecap="round" d="M3 12v6m6-11v16m6-20v24m6-18v12m6-9v6"/>
+      </svg>
+      <h1 class="font-bold tracking-tight text-2xl sm:text-[28px]">Song<span>Bench</span></h1>
+      <div class="summary"><span id="count"></span><i aria-hidden="true"></i>Under 4 s</div>
+    </header>
+
+    <section class="deck text-white" aria-label="Song player">
+      <div class="flex items-center gap-3 sm:gap-4">
+        <button id="play" type="button" class="rounded-full shrink-0 grid place-items-center" aria-label="Play">
+          <svg width="28" height="28" aria-hidden="true"><use href="#start"/></svg>
+        </button>
+        <div class="min-w-0 flex-1" aria-live="polite" aria-atomic="true">
+          <h2 id="title" class="font-bold text-lg sm:text-2xl leading-tight tracking-tight"></h2>
+          <div id="artist" class="text-sm sm:text-[15px] mt-0.5"></div>
+        </div>
+        <button id="restart" type="button" class="rounded-full shrink-0 grid place-items-center" title="Play from the beginning" aria-label="Play from the beginning">
+          <svg width="21" height="21" aria-hidden="true"><use href="#return"/></svg>
+        </button>
+      </div>
+      <!-- The moving edge and the one fixed cue share a scale. -->
+      <div class="detail relative" id="detail">
+        <div class="plot">
+          <div id="grid" aria-hidden="true"></div>
+          <canvas id="intro" aria-hidden="true"></canvas>
+          <div class="stem" id="native-line" aria-hidden="true"></div>
+        </div>
+        <button id="native" class="flag" type="button">
+          <svg width="13" height="13" aria-hidden="true"><use href="#start"/></svg>
+          <span>Native cue</span><b></b>
+        </button>
+        <div class="scale flex justify-between" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="transport flex items-center gap-3 sm:gap-4">
+        <span id="passed">0:00.000</span>
+        <span id="status" role="status"></span>
+        <span id="duration"></span>
+      </div>
+      <p id="error" role="alert" hidden></p>
+      <audio id="track" preload="metadata"></audio>
+    </section>
+
+    <!-- The entries are ordered by cue length. -->
+    <div class="playlist">
+      <table class="w-full text-left">
+        <caption class="sr-only">First-try identifications, ordered by the length of the opening. The native cue is the end of the first correctly identified clip.</caption>
+        <thead><tr>
+          <th scope="col">Song</th>
+          <th scope="col" id="length-label" class="text-right whitespace-nowrap">Native cue</th>
+        </tr></thead>
+        <tbody id="songs"></tbody>
+      </table>
+    </div>
+  </main>
+  <script type="application/json" id="tracks">[{"id":10,"title":"Hypnotize","artist":"The Notorious B.I.G.","native":375,"opening":"hypnotize-cue.wav","wave":"FBR2zOr2+fXo9uLuqdjg3OjU7NTp1uzn7s7x2eC0zKy4qMXD1tfexcbEvcy4qL+2zbe/vcDFr768ydCxsLnMsauopcqluK69yL3Ln6m6trajrrSst6eSprCog6OvmIp/lKaFcW23s5mcm6ikmJ+Pp6SZlJ6Xj5SdmZadmpyNgoiLgdPk5Onh6OPa5uXf3+Dk2M/Wz7myxMrIzsXOwL6+xcXEvMzDxM3Hu7HAurTIsaqxusipt6nLyrOzudHHqsC1y62xwKu1qLWfqbucmKegoaKbl42XkoOLlIOKi4eJg4V7fXqDgX+BhYJ9fXp4c3Z2bmxaYWBmYWBqamlub3WGg5bP6OXu+PXz7vbq4tzAytvZ8+rswe7h8uTr6eTkz62/tci+qb3g2Lq3vcO9t7O1x7WqtLvDsb63ssussbGyx6mspqy/oKq2wcDCwJmfu7msl7e2s6egrLKhf3WorZKBcpqWgmiJsrGWm5WqloedkKSeipuFlJKOnJicl5WXjpecn6Xd6t7q3efZyNTaw8vezL/M077Oy7XMwsHGx8fFxsfCxsPBtcC9w820yrjMzcq/u8rCsbqwyLSnuKzLubelv8OyrLjDy8m/tcO8r7u1wK2xoK2TkpiVjJl8k42Xlo+XjYSPkYeIi4GIf39+h3tvaXJ1ZnF1Z2xnaWhxcnl0cXSKzOzQ9vj19O/y6urV0drb4fHs6eHr6PK88dDrxtDPzb2zyLvP4cSyu8PBt6+yvMi+u7i8xqu8uMu+rry+v6qnupq4rLmmrLyww7GqobmsoKC0r52XhJ2rnnh5oKyEfIekioF4qrmVmJanpKOdk66anpCin5mak4+ZpZmakod5e2uE5+/49vTr8Ornz8rfxeXV6s7myuzk6MPtytOov5u2qsG8y8jcw8K5ucq3rrbEybW5ssPFrLu7y6uquL7Lra2hqLqwvbS507HZ38nbvs2lxsy0v6W5tq+6mqOdn5KJsaOcg46urKyfo6Sli5Glp7SamZigmpqYnZOZmZh7Y1pGburu8/j39OX25NnIsb/C2fPp7cjt2e3l3evZycWquZY="},{"id":15,"title":"Cha Cha Slide","artist":"DJ Casper","native":1000,"opening":"cha-cha-slide-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACRAXHCJSa6/Ezenh5ePP5tLly+vX0LfK0NLLvMSpx6jGp8m4w67Cl8mwtrG0vay5pLWqvq7CuL62xsDcwLm1srXKxa3Kq8Skrba1sLCcmpOVrLvFw7SuyK+xqbSVpY22lYyGh4N+iYKDc4dygmyFcn93hHh8gX54fpGWmqqynaeKo2yHgoOCgIN0gXR2gXl6jWGIgIeEh3eWlYGFlI6Mj4aKiKefs6ayo6ypq5mYpIuQhJKZkIueiY2CjH+MiIGCf3JkbF5lVWNbY1ZkVGN2e3yBf2hyX2Jlbl5oUl5XbWNmcmpsaWpqbmhjanhnh4mIWGFXYVFgZG+NmoqqmX+un3yDanh3Zmp1amZnVFNcV2NaWXl/jYSIqbCt2aaisY6VmKW4yc7R3NnR0cG0r7e2zNDEv7mroZWPloiRkZ6yr6GOd22XpZujnZKVo5iirpN7bl9fWVZSWFtWXlh6goKZj5SflJGVgH97lZOnr6qroqTDwbK1pae5s6urrKWdjamYimtOSEVdZmp5gn2DhY2QpLWurrSWvLu5sbKtg6SnrbO7i7eytrSUrb3DvpK9vrysrLasnHZVT1BOTEtPSUhCPj1ld3l3d3ZnbmpZV1FXTTxLfHh1eW6Jn6a+ybGik5+otrGgnIWDhpiRhZSdmpF9jIJ2anV6god8lZmGkmNbUkxTTT89OjQ6Ozs2Njo1OjsyQlpTbpqgx7u93rK8ormxspSJgXCEmKOcm56mqKuwrrCmk5WZn5eLh3qBf4Z8dIB2cnh3b2tkYmJYWllDSjs+O0JCQ0A6PUpmcXJoaltfVFZXUlBHSExNTVdUWWNcYl9XVWNnZ215gIhsTU5ORERPSEtLTk1OTmd4en1zdGxzbGFcXGRdUE9XV1taWFZWXlpnZlxXW2BmZmKLd3h5qaq7qa62qqaspqaqo6eYlp4="},{"id":9,"title":"Hot in Herre","artist":"Nelly","native":1000,"opening":"hot-in-herre-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMDAwMDAwMDAwQEBgcbMSo4VF9nYVJhb11lTEdOW0tNTWxgXlNJZltXWU5nVVVRRGlVXFhWZVVRTVdcV1ZLWlxTU0hXVkpKQVdZU043WE9OTTtZYVJcSGNWU1NSZVJNT1liU1JYWl5OVU5YYFZTTVRZWFBYUldNW0hWS1JLTFdNS05JXFJHTklXQlNQT1JITkRISkhDSUROUUc+RjhDPTxCOEM/OEEmPz86QD00Pjk/Oig6NTo6LDg4OTk4Mjc6NTYyNTc1NS80LysrLDYqMSkqOTI0OT5JT0hIRU1CT0ZJR0hNQUlLSUVESE1JP0dERUVMRT5NREA8SEFDQEw+P0pAQ0FBRUZDREA+OEE/QDtKOUM6Pz9DPDlBP0Y4QD08Nj4+Pzw6Ojo2Qzc9OD45LzwyRS8+KDowOjc0Nzw7Lzg2ODYwNTU8PTMxMTojNS1AMzMxMzQ1NDIwPTg1LTY4ODY0NTY7LjUvODkzNjc2NS83NjcxNjA4NzU8LjkoNys2LDYtNSwxNTMvLDAxMDgsMDEwNSg3MTo2PjQ5PEJARGJWdWlhYllSVF1haWdXS1Zoam5ucGtmVElXZGBaVldcXldFYWlbYVJBRD1FNTg6LzwtJiQoJysqIyglJyknJyAuKCcvOzU6Rj1RP1JFSklBRENHSUhDSVNMSU5NSkhYVWdiVV9pYFReUE9QYVFfYGBVUFZfVldTU1ZZX1RWSEpOUlpaUk5QVklAUlRYT1hRU0tOSkxPUU0+PEhMT1VUSlNYZ3FhV3JuXG5NP01bU1lQbFFbS05lWl1STWVSXUtUY1leWlxfUUxNVldVQz9eWV1QPWRYVE5EX09SUzthTE9WVl9YVUxZaFRZVVlkXVRVWVhbW1VaWlhhUF1WX1VTW1NWUUteUE1QSldRTE1DW1BJSENTSVRGUFNMS0BPSklCQEZISkxHSFBIRDpHQk1LNUU6QEM2QDI6QjdDNTg5ODc4NzU7ODo7Izg1NjksODA3NjE+ND06NT46Ojg1PjU9ODU5OkBKQEhRPkRDQ0A="},{"id":18,"title":"Cotton Eye Joe","artist":"Rednex","native":1250,"opening":"cotton-eye-joe-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEDxsaFxcXFxcZIEBIZJKknZiZl5aRj4p7YzY1V2ltfJyRiY+VmpmTlJSVlJaTkpSVkpKQj4yKjYmNio+LkIyKh4Z9e4B/fmxKLiotMzM5OzE/P0BDQkhJS0tFSUtKTEtJRkFBRTs2NjhVaXJpY2hwe316e3dsZ2ViaFRBRURDQkNGR0VFR0JGSUlERTk9PDg+Njk3RUJSWGhnR0Q7NzcyMTE0MiolIyV4aFqLnJyalYSHkpabnJqcmZ+YnJiUko+NjYeHhoSIiYOHjImFhIJ2UDIwLSYoMi0uNzxGPDs6ODY/PDlFRExLUlNLTU1NhKCRk5uYl5SUk5CMjomQiYeLiIaBe2xqalpEPj87Mzg6Pzs7QD44P0I/R0VfbomIdHZyd3l2cnBzdnpuc2tlamZsa29ydXV1cmtra2xrbGlpZmZlZmJiZWFkY2NkZnd2ZU9CPTM5PDM1NDs4OD49Pjg3ODE5My4xLissLysoKyorJiQrJytJSElJfJSMlYmOio2KjJCLl5WNkIuKjHxxWDUzMDAwMSwvMC0uLTIxMDc1NDQ6MjcyNkNcVmZmbnd+d2xvb2lqaGhZRkhIRUFISUhISUpJSEpHSUlMSUdCREVGXnZ5dnx+d36NlI+NhHyFfn+Fg4F9dXt6f3t4dX18fnt7fHh1d3V0bG1iWVFMSUxRVlpaZGhpbXp9gYmEf3l2dnl0dW1lVT4zLzIyNERHRUxPVlFcY2hnW2VjYWVobXuUjHyAgYeHfnN2dndwZF9iZWxpaGZlYmBlXVJIRUNJTUhIQ0U6LzQuLSo2UUdIYGt7cXyNl5+srKCUkY6TmpGMjIyIiYmEdG9MOzc2Ozg+QVJcYFRNRD4vLjEtLD0="},{"id":8,"title":"Jump Around","artist":"House of Pain","native":1250,"opening":"jump-around-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADBAQEBgcHC0pOVVFdTmRaZmRTXl9kb2heam5mc3JndnticmJlaG56Znlub3NzanRsZm9rbXFqcW1xdWdudnJwenN1bGt8Znlsbmtvc2t6c21yc3BwbWJocWptbm5pd2ttdG1tZnhvbXFudGtub3FpanRqcHB1bnB/c3l7eHp4d3J3dm5vbWtxbHNucmxtam9xd3Nub3FybXJubnJobGpsb29xcXZwenF1eHBudHBwdXB5enFxdHh0dHNydnFnbHN1bWtta25xa2pla2lpd2t5d2dydWx2a3Bvc3Ntb211dXp2enFtZ3BmbW9qZ2dsa2pqZmdlXWVoZHJ4eHx3b2xvdmtqaG9oY21maHFobGhtbG9vbnhtcnBtc29tbWZrbmxwd2pjbWVqbnNxcHNlcGVrYmlma21pc3x1d25wbWd0cXl5fHN3b3J4anJzaXZ1c3NoY2JnaGxraGtrcXJoa2VlZWp1d3t+f4J4fn92eHlwdoB0cWhmY2lueHh0gHhlcXFqdG5hbHJ3em5rX1ZiYGZzb3JygHp5f3p5hW+CbXN2e212cXNtanJxZnFkb3R6dn5qeGpmYHBhYWlkdm9ra2lycHN2doB3bG5pcHVoZ3BuaW9kZXZxbXl2b21jWmFpYmZwcnV3c3VzcWpwfXFpa3N4d3dpZ2ZsbGtgYllqaWRwZWRgSlBKS0s/QUA/Qzo9QDc1NjM1MzEsMi4uLjcvLzY3LCwqLy8mJSYnJiYqKiUsKSgjJyknKCYmIyQkKCcoKiQmIiAjIiQfIh4fHh0cHRcZGh0ZHBUUExUVFRgVExQVExMSERESEhERExEREQ8PDxEQDQ0MDQ0MCgwMDAwMDQwKCwsLCwwMCwsKCgoLCwwLCwkJCgkJCAgICQsKCgkJCAgJCAoJCAgJCAkIBwcHBwgHBwc="},{"id":7,"title":"Low","artist":"Flo Rida feat. T-Pain","native":1500,"opening":"low-cue.wav","wave":"AAAAAAAAAAgJCAoLCwsMCwwMCQ0MEA0PFBMWFhkXFhoaGhgXFhYaFxQaGBkWGBcWFxcYGRoZFxUWFxsXFhcUGhQZHBkgFBodGB4ZIB4iHSQjICUeJSciKSMpJSonJikgJSYiJyQnJyYsJiopJSomKigvJispJyspKiYrJyQuKygkKycpMScxNig0MDAtLi0nLCkpKTEpMykuNS40MjQyLDYwMigvLS8vKjQ0KjY5MDw1ODo3Nj47OTk8NkQ9QEM5RDNAQDtGPklGR0U9S0ZFRD1APUVFOkY7P0E8Njw2Oz89LEE7MjYvQTo3NS4/hIyNeZyZta6nn6Chnpucp5eNmpSUjI6Ogn2NeXuHf4Rze4B1fXVvdmhycmJsY2xyc4RrbZZ+gYFtfHRoc2Z8cF5pWlFca1hnYGxjZmNpaWFnW3lrdmpcdXV8ZmJ8YXFrZ2todXt4d3docoFocnVnfWdoZEtbYmBUWl9kVFRWV15ZXlllWVtYSWNTWFtJWVddZ0ttf4J7e2pycHdydHhzeHFvd3BiW1dXWVhXTmNbYVZXY1xqZlJjY2dnYm5mYXNudoKIjHh5fnR4fnxyaWl6enp9bGZcV1dOUUxLV01bU1xdT1JLSFNKSFJCU09PWFZpfHZ1bm9ta29nbWdla2ptaW5kST4+QDQ0MjY9PURAPD48PDI1NjI7OTQ/Mz07PGB9d3ZoZGdqaWRkamxqZGE7QEI3NjAtKyssKjI1PDo7ODQ6Ojw+R0A7REpKTktLY3x3d3VybGhsaXh1bXt3dnljVVxQUUxRUVxTUFFOPDI4OkJIPEFJSU5STklJUElZdH58eHBseHdzc210dnVwc3JnSURAP0A9OEA6P0JEUVBSSk5RVVBWV1NbYGJlY3l6dXF3dG9wZGtweXp7fWdjXl1RVUdJQklHSEJGTk1MRkc8PUA0O0E/QkZNTUtKX3d7cHFtb2hoZ2VnZEU8Pz49NC8rJyssLzAwMDI3OUFAPkxNTEtQR1VcUlVtX3h+eHF6bGqJdGl+b4BtaX5pZ3Zrb3ZvcG5lYWhhX2RkXnlscHlma2hwb2Y="},{"id":17,"title":"Dancing Queen","artist":"ABBA","native":1750,"opening":"dancing-queen-cue.wav","wave":"AAAAAAAAAAMDAwMDAwMDAwMDAwMDAwMDBgcZKS1DSk5QaXd4b21wXGB5mZWVl42OkJ+WnLGnpK27q6ais6GZkY2IkJCfgJWilpqijYyonZyvnqKckqSRiqSSopqRm5mKkJKSipWXjomgn5uMkYWHiI6Uj4aKiISKj4iLiouCkIWBgomSmIOKdIiBfnh1i3uKgYKCkIRsbXl+bmhtdHVxcG51enmjxLe7xZ2fm7akqrCmjpCunJ+Sm56LlamboqqMjKWWkI+eopWiorC2qYqcqaCvo6SQkKCYkZqjlJucp5eZmYWcrK+loY+GkI6ShoSJhpKReoySjY6jpqOXmZaaiYx8iox6j4aKm6KllJKSkol5g4mTmaOVk4qamY+WmJnb2su+v7CjxbbRrbisq627lpiaoKSSkZWnqqKbeoqflKOTjKyYjJuKjYmDlJ6RiYiTkJSMmJaHj5STlJ6jr6SgprGulqOkoY6qnKuVkpyMlZ2UmI+JnZKQn6Soqqyuw6aiqaeYjJ+moZmOk5uckpiFjpSjkYqSkce7vsGppaCljaigv7yhrZeUgIJ5Z3hvenGFbnaemZF2mJaBlY93jHyElYONi4OKg3iKiot9komAeoGClpuhlZiToI6inY+nkZOLjaCerqiElo+PmpiheZqFmo2Lq5ekp5WbkY+AkZN1joaLgYmJeot+kYqOiZqGtpup1LrBrKrMv6WptLe5paqblp2GhaCNj5aSi5Cal4p9lX6MiJOQiYKUl5iMlpiOpo+QjIuUkZGPmZWXipqamaORloqTl5qFe46OmZOJi5eYoJyekIyHi4aJfoWDjYaLhXyRg4eGjIN8e3iKgIV8dHh4eYKCd351eGmElbfLvcGtn6q4vqKfuaKVhYCtrZSRmJmcmKScqJmXnJybrpSlrZyjs6msrr6us6mmlZKLnaKeoJ2gopqrq7GPk62qsaSSmJKYo5eHiIybnZuppJSYk5ukpKieoqOdpKWcmqmfmI6OnKCcm6innZSOn5KOioyNe4mGhJ7a1M3NycnGuaapsaiioZ2fn56toJ+gkIyhlIyMfIw="},{"id":16,"title":"The Ketchup Song (Aserejé)","artist":"Las Ketchup","native":2250,"opening":"the-ketchup-song-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAEBQYICAoJCD4vMDIwNjgzMTEwLSsnLy4nKywuKCopJyosKi8mICQmKSQmJSYiISIgIyQkIyUjIB8iIB4hHyQkISUoIiIrJCUuN9HCq5yfr8Gxua7PnNR5wpWSqI+jsJS3mqi1h6egj7SHqrGeq4OZqZKziZ2ui6SShaqDq6iRpXaXpIKpf4qrh6uKm8ursqS9jYWIeIiVfXRtaXlqcHNzeWZmamtmZ1tnXoasrafetOPAw8Df4MSlbHK3sbW0f6SIgottmZyUpYGQrJaejZquw8GpkrKzj3eYfneBZYSLioZ5kYR8foyFcouFaY2SjYmeinqpdIeFpI6OkJKOh3qMdYiJZXyBgnaSgGplc9281salo5m9kqKTiJ5mlo91nZhpkYpwhXVxgZdpn5RznYN6lJCGqpSUo3KTnXSNg2uHcW6SgWuVfXGTZ3mSa4nc1cqovLnAsrabuKC/lqCKcZKMgZ1vhYBnkoaNk32TfXJ/epKPiJyDjXxwjoSNjYWQc4KFdo15gY+DiG51h3qMgYO3rKyzsq2jlo2GfX96goB/bmBwZmtsX2BoZl1YVUhixciY5OOSw+Gb297d141wfpGlnrJ/kauPmHdse4WUiWmPiqGFn56Ql12LoqmKaoiQlXKDoHVpmpuAbIx9hJqIXoydg4GpjYSQjH56o4VzqpF3iaOAipaBfI2Rgn+Ze22HiYmJ0NrTzMWevpKwk52Kt5qCp55+o4iRqXuTnVaOd3+FflqLmYyIaYSKhVeKkWqQdHuKVoJ6ZXd4YIJ+bYl9cIlyb9HK3a9+sLbQn8HLvc6jp25zlIuaiWmgiJeUcIaFj5R7kIGDj3aNh3WZgYx/cIN8iYt/kHt+jXeId3qOgopxfYd/pLaqtqquoIt6dH+Njmp2b2NUZllvc1lmX2BXUkZaTWNjo56zxtrZ08fAw+K9x7+NlZigpJ6dc3J+Z5OLiJhmiIZ/jYScl5J7eIaaiHhzf4twaYSXdm6Vc2OQjnBmlnhpl4Fug5l8gKJ+YpehbIiafXGJgX13j3lukX8="},{"id":34,"title":"Gimme! Gimme! Gimme! (A Man After Midnight)","artist":"ABBA","native":3500,"opening":"gimme-gimme-gimme-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAMDBAQEAwQEBAQEAwQEAwQEBAQDBAQEAwMEAwMDAwQDBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAMEBQQEBAQEBAQFCg0WGyA8R1tWTFRRUFVcVlRbXFdcWlpXVFVXVlZWVFNTUVdbWVtUVVhcU1xcYlJgX11XW1lOVVtLTVlYXGlXY15LXFxYVlZaWFRUVFlWWF9cXlJaV1leXWZaXV5fX1xfWFJSTU1OT1FSUE5NTFFgW2FhV29teXl/eoB9hYeEioZ+inR+fXJ2cG5uZ2hnWmZjZWdpZmNkZGNsa2dgYl1jZmpwcW9wZmpiamdob2lucm1raGVmWGxiYnNoaHptd3ZvbHR2bmNtaGRnbmtqcmxvbGppaWBgY1pZVFdYXFZgZmdfXGJqY2JsZV5daWdgXWVjYllgX1djX2JdZGxlZGZmZmpoZGNlXV9pY1hmZGNbXmhkY2RZXltuY2NaXVhXX2ZfX2VqXGxhWlxbb2pfWl1hWmlmW1leYltaY1pTWFxXVWFfW1hSVltdWlpWX2x4eHZufHx9bWxkYmVjcWhlbmNhbWhfZGtnY2BsZmtoc3VicG5wbX6Be3F4dWxob2deZGttZ2tsY2VqZF9kZ11nZWNobnFrcm1zdmt3a2xmZWZkY2tlaGyAZHJ7dGpmbWZrZVlmXWBebG5dZGdhXmZsWmhlZWFkZmdjYFpTWltTX1JcZV1aXlVcX1pdVFpgX1NXU1RmW1hRbVtdWGJdWmhgZl9ha1tqaWFsY2VnZWBfXGJjYF5aX11dX2NTXGBZV15cWlxhV11ZW1FTUlhQVVlUZWN2aG5gdml+d2t0c2l2fm50Y3RreGd8dIBrfWx4ZW9iaV1uZmRkZ2ZtZmw="},{"id":1,"title":"Everybody (Backstreet's Back)","artist":"Backstreet Boys","native":3750,"opening":"everybody-cue.wav","wave":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADBwcICggIDAsYICMmLSkoKysuMzUtOTAwOjQ6NUM5OUQ3QzlMQUA/QURCSkJOS0NETVRPRUdAPk4/Rz9FRUBJPkI8PTxGSkc9OkNBQUA9P047PkU/RzlIP0pPO0pDRD9ASERGO0I+SD89Qz4+VDw9Tjo7NEBDOzs/QEVCQ0BGSURLSEpIR0hIUT5IQFBGTkpMR1BVTkhNSkVQO1BASEdFSkhJPkdGQT9BQkhERzpJRUJOUkpDT0ZFTEc7QD5ARDQ+Ozo8QDQ7NzgzMz06OzozPz01MT44QTczMz8+Pj9HRUg9Q0BFRUVHOU49RUZKRElHRExITExNREJSSVJKTE5LSk5GQ01TRE5PVUtKUkZNRVVERlRNT0tKW1NJSlZRSUxMTVBaUEhIT1BZTkVTTElLSkpHRkVETUpMRlJPS0tNUk9dRVNPSVNVSVxmU19fZFxZYV9aX1FcYltUY1xhV1hWVFtjVFhSWl1eVlRXX11eXlJgU09TWlxUW1ZSWlFUT1ZjVVhpVlhYbVxPW1RUVFZVTkxXVE1ZTlpMU1ZPVUpOT1BIT1FOT1VbW2BpWGRaY2RzamhtaGdZX19aYGlkYmVYYVtYX1hUWFJNUl5WWV5eW2VfWVtQVE9OV1RWWVliXWBXW2NdVmRZWl5jZGJhbGhhZGRqaGRrX25jYlVdWF5YW15aWWBhYGVkbWdmXmxiYWVkaHVrbW5tdHFrZmh3Y2txX2RsaXBjYWZqX11dbGNXZWNdZ1ttZmVhYGlvZGtnb3xuc3dvbYdvhHaCdXx/eHONd42FfpB/goaDf4+LeIeElYWQj4+RoZOpqqupmpWrtJ2Xp5qclomvlp2Wn5mQn6q7jIuioJuHopydpZqeo56emp6oooumoqSXjpeXs5J+l6CUgKSZlpCXk42ki4WZnZWmj5CWg5aPnZ+VnrWam5aekI2Oo6GTkZaCkqGGiqaBg4eQk4qEi4h2kop/go4="},{"id":21,"title":"Stayin’ Alive","artist":"Bee Gees","native":3750,"opening":"stayin-alive-cue.wav","wave":"AAAAAAAAAAMDAwMDAwMDAwMDAwMAAwMDAwMDAAMDAwMDAwMDAwADAwADAwMDAwMAAwMAAwMDAwcJFBQWHEVaZq/f7Nfl49bCxaPW18itqrSZrqOprJaqpJTEnK+flLChnZ6cna+dqKOttqGkgLmbpLCuvZ21nM+Uu5SqrMeonbGcs6Srn5+faLemm56VoWV3hJN4amdmcVVym6GTopuJtaKGmJ6dlpiQj52WloyAm458l4mWiOLq9cPsz+nZ1bWOtLOVoHeNhnp5bFx2gmhqWXJea2KCaV1eYXFnXV9tVmtoVG9xVF9gV15QXnZpWZKGsKiit6Cqtp6QnpCidY+YjZeaioZ/i5SFiI+QjomQipKQi4iLkZuhkJKKgGt8dXJyamVsZmBWZGfF3OLf4dXDzL6ttbl9s8WpooKHoJJ+gJmOnoiNmZN9iI19jm6KmZ+EjouHlm+Bh5F2e4OPmG+KiJyJjq+jrJu7uaKkoLiUkX6hmYiIj61/eoKHkGuHiJF6jYCBiHaRh31rlYeEgnWKg3t/mYB/X2J8c25hkNLcyN/w5e3MucnMtsTEkqSQi4uFhKuXinuAhoGXg3lwa4WQgHqCiYN8gIqWgHGEjYZxdYKGfW+ck5Rzj6KYkKqdlZ+hmJOSiIaEh5WMdpOBhIKDh4hxfXd5k5uCioNjd3JeXWBdY0xeZlpdYmVQX2FnaHCAeN3r5uDj5N/QltTfxci5oq6qv7C6uqeUhZa7nLe2pH/AuJ+drLWhrKOur56tpLifpJmmvZa0lsCfpqOW0JW/qbymtZ2WwIqzjZ+Kj3COcHJ/aXlfZFBoXWxxanCPfYuPiZmSiJCIgpaNiX6DgISCeIt8fX6/zd7j8c3wz925t8KMo4uLe2p4Y3VcYI1sZGxaZ19tX2pnaWNpc2RpYF5aalNrb2RNUGBjUVdcaGdliqSVvbyYoKmwx7SwobCtnb+ZhYy/sYG0oYqurYuZrKyDta6Fp7SLaaGgcJOMenOBg3uWeXN+e4GHn6vb8Onj5M3Mz726xrt8raaMqrSNp8Cjsa6Qq7Kdn7Kcnqdto692kqQ="}]</script>
+  <script>
+  'use strict';
+  const byId = id => document.getElementById(id);
+const clamp = (x, lo, hi) => Math.max(lo, Math.min(x, hi));
+const durationText = seconds => Math.floor(seconds / 60) + ':' +
+  String(Math.floor(seconds % 60)).padStart(2,'0');
+const millis = ms => (ms/1000).toFixed(3);
+
+function waveform(canvas) {
+  let off, on, edge = -1;
+  const ctx = canvas.getContext('2d');
+  function layout(data) {
+    const width = canvas.clientWidth, height = canvas.clientHeight;
+    const dpi = Math.max(1, window.devicePixelRatio || 1);
+    canvas.width = Math.round(width * dpi);
+    canvas.height = Math.round(height * dpi);
+    const count = Math.max(1, Math.floor(width / (width<440 ? 3.35 : 4.1)));
+    const bars = new Float32Array(count);
+    let tallest = 1;
+    for (let i=0; i<count; i++) {
+      const a = Math.floor(data.length*i/count), b = Math.ceil(data.length*(i+1)/count);
+      let peak=0, total=0;
+      for (let j=a; j<b; j++) {
+        peak=Math.max(data[j],peak);
+        total+=data[j];
+      }
+      bars[i] = .62*peak+.38*total/(b-a);
+      tallest = Math.max(tallest,bars[i]);
+    }
+    function layer(color) {
+      const layer = document.createElement('canvas');
+      layer.width=canvas.width;
+      layer.height=canvas.height;
+      const brush=layer.getContext('2d');
+      brush.scale(dpi,dpi);
+      brush.strokeStyle=color;
+      brush.lineCap='round';
+      const step=width/count;
+      brush.lineWidth=step*.67;
+      brush.beginPath();
+      for (let i=0; i<count; i++) {
+        const x=(i+.5)*step;
+        const y=Math.max(.12, (height/2-6)*bars[i]/tallest);
+        brush.moveTo(x,height/2-y);
+        brush.lineTo(x,height/2+y);
+      }
+      brush.stroke();
+      return layer;
+    }
+    off=layer('#74839e');
+    on=layer('#66f3d0');
+    edge=-1;
+  }
+  function light(ratio) {
+    const w=canvas.width, h=canvas.height;
+    const x=Math.round(clamp(ratio,0,1)*w);
+    if (!off || edge===x) return;
+    edge=x;
+    ctx.clearRect(0,0,w,h);
+    if (x<w) ctx.drawImage(off,x,0,w-x,h,x,0,w-x,h);
+    if (x>0) ctx.drawImage(on,0,0,x,h,0,0,x,h);
+    if (x>0 && x<w) {
+      const glow = ctx.createLinearGradient(Math.max(0,x-34),0,x,0);
+      glow.addColorStop(0,'#ffffff00');
+      glow.addColorStop(1,'#ffffffce');
+      ctx.globalCompositeOperation='source-atop';
+      ctx.fillStyle=glow;
+      ctx.fillRect(Math.max(0,x-34),0,Math.min(34,x),h);
+      ctx.globalCompositeOperation='source-over';
+    }
+  }
+  return {layout,light};
+}
+
+const span=4000;
+const detail=byId('detail');
+const opening=waveform(byId('intro'));
+const signals=new Map();
+
+function drawSong(song) {
+  if(!signals.has(song.id))
+    signals.set(song.id,Uint8Array.from(atob(song.wave),s=>s.charCodeAt(0)));
+  const signal=signals.get(song.id);
+  opening.layout(signal.subarray(0,span/5));
+  const ratio=song.native/span;
+  detail.querySelectorAll('.scale span').forEach((label,index)=>{
+    label.textContent=(index*span/4000)+' s';
+  });
+  const flag=byId('native');
+  flag.querySelector('b').textContent=millis(song.native)+' s';
+  flag.title='Play the first '+millis(song.native)+' seconds of '+song.title;
+  flag.setAttribute('aria-label',flag.title);
+  byId('native-line').style.left=100*ratio+'%';
+  const width=flag.offsetWidth;
+  flag.style.left=clamp(detail.clientWidth*ratio-width/2,0,detail.clientWidth-width)+'px';
+  detail.style.setProperty('--cut',(100*ratio)+'%');
+}
+
+const songs=JSON.parse(byId('tracks').textContent);
+const audio=byId('track'),deck=audio.closest('.deck');
+const buttons=new Map();
+let song=songs[0],frame=0,ticket=0;
+const limit=()=>song.native;
+const isPlaying=()=>!audio.paused && !audio.ended;
+const clock=ms=>durationText(ms/1000)+'.'+String(ms%1000).padStart(3,'0');
+
+byId('count').textContent=songs.length+' songs';
+
+function paint() {
+  const t=audio.ended?limit():clamp(Math.round(audio.currentTime*1000),0,limit());
+  opening.light(t/span);
+  byId('native').classList.toggle('lit',t>=song.native);
+  byId('passed').textContent=clock(t);
+
+}
+function tick() {
+  paint();
+  if(isPlaying()) frame=requestAnimationFrame(tick);
+}
+function icon(button,on) {
+  const use=button.querySelector('use'), href=on?'#pause':'#start';
+  if(use.getAttribute('href')!==href) use.setAttribute('href',href);
+}
+function reflect() {
+  cancelAnimationFrame(frame);
+  const on=isPlaying();
+  const verb=on?'Pause':audio.ended?'Replay':audio.currentTime?'Resume':'Play';
+  const toggle=byId('play');
+  icon(toggle,on);
+  toggle.title=verb;
+  toggle.setAttribute('aria-label',verb+' '+song.title+' · Native cue');
+  const status=byId('status');
+  const message=audio.ended?'Stopped at cue':on?'Playing to cue':audio.currentTime?'Paused':'Stops at cue';
+  if(status.textContent!==message)status.textContent=message;
+  const b=buttons.get(song);
+  icon(b,on);
+  b.setAttribute('aria-label',verb+' '+song.title+' by '+song.artist);
+  tick();
+}
+function failed(){
+  byId('error').textContent='Could not play this track. Keep the SongBench folder alongside index.html.';
+  byId('error').hidden=false;
+  reflect();
+}
+function play(){
+  byId('error').hidden=true;
+  const request=++ticket;
+  if(audio.ended || audio.currentTime*1000>=limit())audio.currentTime=0;
+  audio.play().catch(err=>{
+    if(request===ticket && err.name!=='AbortError')failed();
+  });
+  reflect();
+}
+function toggle(){
+  if(!isPlaying())return play();
+  audio.pause();
+  reflect();
+}
+function fromStart(){audio.currentTime=0; play();}
+
+function choose(item,autoplay=true) {
+  ++ticket;
+  audio.pause();
+  const old=buttons.get(song);
+  icon(old,false);
+  old.removeAttribute('aria-current');
+  old.setAttribute('aria-label','Play '+song.title+' by '+song.artist);
+  old.closest('tr').classList.remove('active');
+  song=item;
+  const chosen=buttons.get(song);
+  chosen.setAttribute('aria-current','true');
+  chosen.closest('tr').classList.add('active');
+  const path='SongBench/media/'+song.opening;
+  if(audio.getAttribute('src')!==path || audio.error){
+    audio.src=path;
+    audio.load();
+  } else audio.currentTime=0;
+  byId('error').hidden=true;
+  byId('title').textContent=song.title;
+  const credit=byId('artist');
+  credit.textContent=song.artist;
+  byId('duration').textContent=clock(song.native);
+  drawSong(song);
+  if(autoplay)play();else reflect();
+}
+
+byId('native').addEventListener('click',()=>choose(song));
+byId('play').addEventListener('click',toggle);
+byId('restart').addEventListener('click',fromStart);
+for(const event of ['playing','pause','loadedmetadata','seeked','ended'])audio.addEventListener(event,reflect);
+audio.addEventListener('error',()=>{if(audio.error)failed();});
+audio.addEventListener('timeupdate',paint);
+document.addEventListener('keydown',e=>{
+  if(e.code==='Space' && e.target===document.body && !e.repeat){
+    e.preventDefault();toggle();
+  }
+});
+
+for (const item of songs) {
+  const row=byId('songs').insertRow();
+  const cell=row.insertCell();
+  cell.innerHTML='<button type="button"><svg aria-hidden="true"><use href="#start"/></svg><span><strong></strong><small></small></span></button>';
+  const b=cell.querySelector('button');
+  b.querySelector('strong').textContent=item.title;
+  b.querySelector('small').textContent=item.artist;
+  b.setAttribute('aria-label','Play '+item.title+' by '+item.artist);
+  const length=row.insertCell();
+  const cue=length.appendChild(document.createElement('time'));
+  cue.dateTime='PT'+millis(item.native)+'S';
+  cue.textContent=millis(item.native)+' s';
+  buttons.set(item,b);
+  row.addEventListener('click',()=>{
+    if(item===song)toggle();else choose(item);
+    if(byId('play').getBoundingClientRect().top<0)deck.scrollIntoView({block:'start'});
+  });
+}
+choose(song,false);
+const resize=new ResizeObserver(()=>{drawSong(song);paint()});
+resize.observe(detail);
+
+  </script>
+</body>
+</html>
